@@ -38,8 +38,8 @@ Aplicação web full-stack para pedidos online de sorvetes artesanais e milkshak
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com/CiniraSanca-123/Gelato-e-Shake.
-cd gelato-e-shake
+git clone https://github.com/CiniraSanca-123/Gelato-e-Shake-.
+cd gelato-e-shake-
 ```
 
 ### 2. Configurar o Back-end
@@ -51,8 +51,8 @@ npm run dev
 ```
 
 ### 3. Configurar o Front-end
+> **Em desenvolvimento.** Hoje o repositório contém o protótipo em HTML (`index.html`). O back-end e o banco de dados estão sendo construídos.
 ```bash
-Em desenvolvimento. Hoje o repositório contém o protótipo em HTML (index.html). O back-end e o banco estão sendo construídos.
 cd frontend
 npm install
 npm run dev
