@@ -1,5 +1,3 @@
-# Gelato-e-Shake
-Projeto de site para uma loja de venda de sorvetes e milkshakes (fictício)
 
 # 🍦 Gelato & Shake — Plataforma de Cardápio Digital e Delivery
 
@@ -7,9 +5,9 @@ Aplicação web full-stack para pedidos online de sorvetes artesanais e milkshak
 
 ## 🚀 Tecnologias Utilizadas
 
-* **Front-end:** React, TypeScript *(opcional)*, CSS / Tailwind
+* **Front-end:** React, TypeScript,Tailwind
 * **Back-end:** Node.js, Express
-* **Banco de Dados:** SQL (PostgreSQL / MySQL)
+* **Banco de Dados:** SQL (PostgreSQL)
 * **Autenticação:** JWT (JSON Web Token) & Bcrypt
 
 ## ✨ Funcionalidades
@@ -40,8 +38,8 @@ Aplicação web full-stack para pedidos online de sorvetes artesanais e milkshak
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com
-cd gelato-shake
+git clone https://github.com/CiniraSanca-123/Gelato-e-Shake.
+cd gelato-e-shake
 ```
 
 ### 2. Configurar o Back-end
@@ -54,6 +52,7 @@ npm run dev
 
 ### 3. Configurar o Front-end
 ```bash
+Em desenvolvimento. Hoje o repositório contém o protótipo em HTML (index.html). O back-end e o banco estão sendo construídos.
 cd frontend
 npm install
 npm run dev
